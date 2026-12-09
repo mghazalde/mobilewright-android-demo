@@ -25,8 +25,9 @@ test.describe('Cart and checkout', () => {
     // Shipping address
     await byId(screen, 'fullNameET').fill(SHIPPING.fullName);
     await byId(screen, 'address1ET').fill(SHIPPING.address1);
+    await byId(screen, 'cityET').scrollIntoViewIfNeeded();
     await byId(screen, 'cityET').fill(SHIPPING.city);
-    await screen.swipe('up');
+    await byId(screen, 'zipET').scrollIntoViewIfNeeded();
     await byId(screen, 'zipET').fill(SHIPPING.zip);
     await byId(screen, 'countryET').fill(SHIPPING.country);
     await screen.swipe('up');
