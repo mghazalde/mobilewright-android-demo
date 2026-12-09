@@ -25,3 +25,12 @@ export const PAYMENT = {
   expiry: '0325',
   cvv: '123',
 };
+
+/**
+ * Fill a text field, then press BACK once to close the soft keyboard.
+ * Without this the keyboard covers the next field and later fills land in the wrong input.
+ */
+export async function fillAndClose(screen: Screen, name: string, text: string) {
+  await byId(screen, name).fill(text);
+  await screen.pressButton('BACK');
+}
