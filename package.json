@@ -1,0 +1,25 @@
+{
+  "name": "mobilewright-android-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobilewright (Playwright-style API) UI tests for the Sauce Labs My Demo App on Android",
+  "author": "Mohamed Ghazal",
+  "license": "MIT",
+  "scripts": {
+    "fetch-apk": "bash scripts/fetch-apk.sh",
+    "doctor": "mobilewright doctor",
+    "test": "mobilewright test",
+    "test:html": "mobilewright test --reporter html",
+    "report": "mobilewright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@mobilewright/test": "^1.0.1",
+    "@types/node": "^22.0.0",
+    "mobilewright": "^1.0.1",
+    "typescript": "~5.9.3"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

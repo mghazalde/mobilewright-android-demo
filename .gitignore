@@ -1,0 +1,8 @@
+node_modules/
+apps/
+reports/
+test-results/
+mobilewright-report/
+playwright-report/
+*.log
+.DS_Store
